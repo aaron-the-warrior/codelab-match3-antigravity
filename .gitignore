@@ -1,0 +1,9 @@
+# Archivos binarios compilados
+*.exe
+*.wasm
+server
+
+# Archivos temporales de compilación y sistema
+*.log
+.gemini/
+scratch/
